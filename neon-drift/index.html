@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEON DRIFT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="canvas-container"></div>
+
+  <div id="hud">
+    <div class="hud-block">
+      <div class="hud-label">Score</div>
+      <div class="hud-value" id="score-val">0</div>
+    </div>
+    <div class="hud-block" style="text-align:right">
+      <div class="hud-label">Best</div>
+      <div class="hud-value" id="best-val">0</div>
+    </div>
+  </div>
+
+  <div id="speed-bar-wrap">
+    <div id="speed-bar-label">SPEED</div>
+    <div id="speed-bar-bg">
+      <div id="speed-bar"></div>
+    </div>
+  </div>
+
+  <div id="controls-hint">
+    ← → STEER<br />
+    SPACE BOOST
+  </div>
+
+  <div id="overlay">
+    <h1>NEON DRIFT</h1>
+    <div class="sub">ARCADE ROAD RACING</div>
+    <div class="score-display" id="final-score"></div>
+    <div class="score-label" id="final-label">SCORE</div>
+    <button id="start-btn">PRESS START</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/constants.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/road.js"></script>
+  <script src="js/car.js"></script>
+  <script src="js/obstacles.js"></script>
+  <script src="js/environment.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
